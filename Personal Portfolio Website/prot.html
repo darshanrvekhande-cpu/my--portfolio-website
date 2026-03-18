@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Portfolio 2025</title>
+    <link rel="stylesheet" href="port.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+</head>
+<body class="light-mode">
+    <nav class="glass-nav">
+        <div class="logo">Dev<span>Folio</span></div>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <button id="theme-btn" class="icon-btn" type="button" aria-label="Toggle theme"><i data-lucide="moon"></i></button>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <h1 id="welcome-text">Coding the <span class="gradient-text">Future</span></h1>
+            <p class="hero-subtitle">Full-stack developer specializing in high-performance digital experiences.</p>
+            <div class="hero-btns">
+                <button class="cta-btn primary" type="button" onclick="scrollToProjects()">View Work</button>
+                <button class="cta-btn secondary" type="button" onclick="showContact()">Let's Talk</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i data-lucide="chevron-down"></i>
+        </div>
+    </header>
+
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>I'm a passionate developer who builds modern web applications with clean code and great UX. I love turning ideas into reality through technology.</p>
+                <div class="skills-tags">
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">AI/ML</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="filter-bar">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="web">Web Apps</button>
+            <button class="filter-btn" type="button" data-filter="ai">AI/ML</button>
+
+            
+        </div>
+        <div class="grid" id="project-grid"></div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-subtitle">Have a project in mind? Let's build something amazing together.</p>
+        <div class="contact-links">
+            <a href="darshan.r.vekhande@gmail.com" class="contact-btn"><i data-lucide="mail"></i> Email</a>
+            <a href="https://github.com/darshanrvekhande-cpu" target="_blank" rel="noopener" class="contact-btn"><i data-lucide="github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/deven-vekhande-323003338/" target="_blank" rel="noopener" class="contact-btn"><i data-lucide="linkedin"></i> LinkedIn</a>
+        </div>
+    </section>
+
+    <div id="contact-modal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" type="button" onclick="closeContactModal()" aria-label="Close"><i data-lucide="x"></i></button>
+            <h3>Let's Talk</h3>
+            <p>Reach out for collaborations, freelance work, or just a friendly chat!</p>
+            <a href="mailto:hello@example.com" class="cta-btn primary">Send Email</a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 DevFolio. Built with passion.</p>
+    </footer>
+
+    <script src="port.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
